@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pomodoro",
+  "name": "Pomodoro Timer",
+  "version": "1.0.0",
+  "author": "ronnie",
+  "description": "Work/break countdown timer with desktop notifications",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Pomodoro Timer",
+    "description": "Work/break countdown timer with desktop notifications",
+    "category": "Productivity",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
