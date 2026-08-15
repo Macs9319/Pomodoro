@@ -5,7 +5,6 @@ plugin for the [Omarchy](https://omarchy.org/) shell bar. Shows a single
 monochrome hourglass icon in the bar; click it to open a popup with the
 countdown, progress bar, and controls.
 
-![Bar icon](docs/bar-icon.png)
 ![Popup](docs/popup.png)
 
 ## Install
